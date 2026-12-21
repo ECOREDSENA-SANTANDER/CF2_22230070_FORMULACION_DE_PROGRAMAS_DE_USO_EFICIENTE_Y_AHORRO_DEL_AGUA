@@ -942,7 +942,7 @@
                       span.mb-0 Reducción de la presión sobre las fuentes de abastecimiento. 
                     li.mb-0
                       i.fas.fa-circle
-                      span.mb-0 Disminución del consumo total de agua. .
+                      span.mb-0 Disminución del consumo total de agua.
                 .col-md-6
                   ul.lista-ul.fa-lista.l-circle.mb-0
                     li.mb-0
@@ -950,7 +950,7 @@
                       span.mb-0 Reducción de la cantidad de agua captada de la fuente. 
                     li.mb-0
                       i.fas.fa-circle
-                      span.mb-0 Disminución de los costos asociados al consumo de agua
+                      span.mb-0 Disminución de los costos asociados al consumo de agua.
             .col-lg-2.d-none.d-lg-block
               img(src='@/assets/curso/temas/t1/paso2-5.svg', alt='')    
 
@@ -1196,37 +1196,38 @@
                   i.fas.fa-circle
                   span.mb-0 Participación en esquemas de pago por servicios ambientales.
             .col-md-11.col-lg-5
-              p Aunque no reducen directamente el consumo de agua, fortalecen la sostenibilidad del recurso a largo plazo.
-            .col-md-11.mt-4
-              .titulo-sexto.color-acento-contenido.mb-3
-                h5 Tabla 4.
-                span Comparación de las medidas de manejo
-              .tabla-a.color-primario.min-w
-                table.bg-white
-                  thead
-                    tr
-                      th.w-25 Tipo de medida
-                      th Objetivo
-                      th Ejemplos
-                  tbody
-                    tr
-                      td.fw-bold Prevención
-                      td Evitar la ocurrencia de problemas.
-                      td Mantenimiento preventivo, micromedición, inspecciones.
-                    tr
-                      td.fw-bold Mitigación
-                      td Reducir los efectos de un problema.
-                      td reúso, recirculación, almacenamiento.
-                    tr
-                      td.fw-bold Corrección
-                      td Solucionar problemas existentes.
-                      td Reparación de fugas, cambio de tuberías.
-                    tr
-                      td.fw-bold Compensación
-                      td Generar beneficios ambientales.
-                      td Reforestación, restauración de cuencas.
+              p Aunque no reducen directamente el consumo de agua, fortalecen la sostenibilidad del recurso a largo plazo.              
       .col-lg-4.d-none.d-lg-block(data-aos="fade-left")
         img(src='@/assets/curso/temas/t1/26.png', alt='')
+      
+    .mb-5(data-aos="fade-down")
+      .titulo-sexto.color-acento-contenido.mb-3
+        h5 Tabla 4.
+        span Comparación de las medidas de manejo
+      .tabla-a.color-primario.min-w
+        table.bg-white
+          thead
+            tr
+              th.w-25 Tipo de medida
+              th Objetivo
+              th Ejemplos
+          tbody
+            tr
+              td.fw-bold Prevención
+              td Evitar la ocurrencia de problemas.
+              td Mantenimiento preventivo, micromedición, inspecciones.
+            tr
+              td.fw-bold Mitigación
+              td Reducir los efectos de un problema.
+              td reúso, recirculación, almacenamiento.
+            tr
+              td.fw-bold Corrección
+              td Solucionar problemas existentes.
+              td Reparación de fugas, cambio de tuberías.
+            tr
+              td.fw-bold Compensación
+              td Generar beneficios ambientales.
+              td Reforestación, restauración de cuencas.
 
     .subt.mb-4(data-aos='fade-right')
       img(src='@/assets/curso/temas/t1/subt.svg', alt='')
@@ -1353,7 +1354,7 @@
         h5 Figura 3. 
         span Medidas de intervención
       figure
-        img(src='@/assets/curso/temas/t1/fig3.svg', alt='Presenta dos categorías: medidas estructurales, como construcción de tanques, cambio de redes hidráulicas, instalación de equipos ahorradores, captación de aguas lluvias y sistemas de reúso; y medidas no estructurales, como capacitación, actualización de procedimientos, mantenimiento, inspecciones, auditorías e implementación de indicadores. Rediseña la figura ')
+        img(src='@/assets/curso/temas/t1/fig3.svg', alt='Presenta dos categorías: medidas estructurales, como construcción de tanques, cambio de redes hidráulicas, instalación de equipos ahorradores, captación de aguas lluvias y sistemas de reúso; y medidas no estructurales, como capacitación, actualización de procedimientos, mantenimiento, inspecciones, auditorías e implementación de indicadores.')
 
 
     Separador
@@ -1543,7 +1544,7 @@
     .row.justify-content-center.align-items-center.mb-5(data-aos='fade')
       .col-lg-6
         p Las fichas técnicas contienen las especificaciones del fabricante y constituyen uno de los principales insumos para seleccionar una tecnología. 
-        p Antes de adquirir un equipo es recomendable analizar:
+        p Antes de adquirir un equipo, es recomendable analizar:
         .row.justify-content-center
           .col-lg-6.col-md-6
             ul.lista-ul.fa-lista.l-circle.mb-0
