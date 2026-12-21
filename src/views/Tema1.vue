@@ -1080,7 +1080,7 @@
 
     p.mb-4 Las medidas de manejo constituyen el conjunto de acciones implementadas para prevenir, controlar o reducir los impactos derivados del uso del agua. En el PUEAA se clasifican en medidas de prevención, mitigación, corrección y compensación. 
 
-    .row.justify-content-center.mb-5
+    .row.justify-content-center.mb-4
       .col-lg-8(data-aos="fade-right")
         AcordionA(tipo="b" clase-tarjeta="tarjeta bg-color-4")
           .row(titulo="Medidas de prevención")
